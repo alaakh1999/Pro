@@ -3,6 +3,9 @@
     margin: 0;
     box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+}
 :root{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -43,7 +46,7 @@ nav .container ul li a:hover{
 /* Header */
 header{
     height: 100vh;
-    background-image: url(./image/hero-bg.jpg);
+    background-image: url(../image/hero-bg.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -259,7 +262,7 @@ header .layout p::after{
 /* ------------------------------------ */
 #blog{
     
-    background-image: url(./image/counters-bg.jpg);
+    background-image: url(../image/counters-bg.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -298,8 +301,7 @@ header .layout p::after{
 #contact{
     background-color: #eee;
     margin-top: 40px;
-    width: 100%;
-    background-image: url(./image/overlay-bg.jpg);
+    background-image: url(../image/overlay-bg.jpg);
     
     background-position: center;
     background-repeat: no-repeat;
